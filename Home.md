@@ -1,7 +1,7 @@
 Welcome to the Heavy-Engine 2 wiki!
 This site contains details of Heavy-Engine 2 features . Heavy-Engine 2 is a environment for 2d game development.
 
-Site Map
+**Site Map**
 ***
 
 * Introduction to Heavy-Engine 2 - Learn to use heavy engine 2 by creating , loading projects and saving them.
@@ -15,7 +15,7 @@ Site Map
 * Learning about Packages - Covers details about Packages and their usage.
 * Learning about Packing and Distrubution - Covers details about packing and distribution and specifications for multiple platforms.
 
-References Pages
+**References Pages**
 ***
 
 * Scripting with platforms based languages.
