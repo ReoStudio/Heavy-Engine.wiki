@@ -1,5 +1,5 @@
 Welcome to the Heavy-Engine 2 wiki!
-This site contains details of Heavy-Engine 2 features . Heavy-Engine 2 is a environment for 2d game development.
+This site contains details of Heavy-Engine 2 features . Heavy-Engine 2 is a environment for 2d game development . If you are a contributer to Heavy Engine 2 , please visit the contributers page for more further details about contribution.
 
 **Site Map**
 ***
