@@ -11,4 +11,9 @@ Heavy Engine 2 is a 2d game design editor as well as a application programmming 
 
 Now you are all ready to start with Heavy Engine 2.
 
-## Creating a new project
+## Opening a new project
+* Start the Heavy Engine 2 editor.
+* Click Load Project.
+* Click Browse and find the place where you have stored the project Example01 and click that folder.
+
+Now your project is loaded successfully.
