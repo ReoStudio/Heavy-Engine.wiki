@@ -1,4 +1,4 @@
 * Documentation
 * Tutorials
-  * [Learning of Heavy Engine 2](https://github.com/ReoStudio/Heavy-Engine/wiki/Introduction-to-Heavy-Engine-2)
+  * [Basics of Heavy Engine 2](https://github.com/ReoStudio/Heavy-Engine/wiki/Introduction-to-Heavy-Engine-2)
   * 
