@@ -18,5 +18,5 @@ This site contains details of Heavy-Engine 2 features . Heavy-Engine 2 is a envi
 **References Pages**
 ***
 
-* Scripting with platforms based languages.
-* Native API documentation.
+* **Scripting**
+* **API documentation**
